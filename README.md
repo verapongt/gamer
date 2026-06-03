@@ -9,7 +9,7 @@
 - Dashboard เทียบจำนวนเกมที่เล่นแล้วของทุกคน
 - กรองตามชื่อเกม หมวดหมู่ คะแนน และสถานะ
 - Copy/import room code เพื่อแชร์ข้อมูลความคืบหน้ากัน
-- รายชื่อเกมอ้างอิงจากหน้า [Metacritic Best Games 2016-2026](https://www.metacritic.com/browse/game/?releaseYearMin=2016&releaseYearMax=2026) หน้า 1-5 และใส่ภาพปกเกมในรายการ
+- รายชื่อเกมอ้างอิงจากหน้า [Metacritic Best Games 2016-2026](https://www.metacritic.com/browse/game/?releaseYearMin=2016&releaseYearMax=2026) หน้า 1-15 และใส่ภาพปกเกมในรายการ
 
 ## ใช้งาน
 
